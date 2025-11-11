@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arduino - Plataforma de Electrónica Abierta</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="theme-switch">
+        <input type="checkbox" id="theme-toggle">
+        <label for="theme-toggle">
+            <span class="theme-icon">🌙</span>
+        </label>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Arduino</h1>
+            <p>Plataforma de electrónica abierta para la creación de prototipos</p>
+        </header>
+        
+        <div class="tabs">
+            <button class="tab active" onclick="openTab('inicio')">Inicio</button>
+            <button class="tab" onclick="openTab('servicios')">Productos</button>
+            <button class="tab" onclick="openTab('nosotros')">Comunidad</button>
+            <button class="tab" onclick="openTab('productos')">Proyectos</button>
+            <button class="tab" onclick="openTab('contacto')">Contacto</button>
+        </div>
+        
+        <div id="inicio" class="tab-content active">
+            <div class="content-wrapper">
+                <h2>Bienvenido al Mundo Arduino</h2>
+                <p>Arduino es una plataforma de creación de electrónica de código abierto, basada en hardware y software flexibles y fáciles de usar. Está destinado a artistas, diseñadores, aficionados y cualquier persona interesada en crear objetos o entornos interactivos.</p>
+                
+                <div class="image-container">
+                    <div class="image-box">
+                        <img src="Imagenes/placaarduino.png" alt="Placa Arduino">
+                        <div class="caption">Placa Arduino Uno</div>
+                    </div>
+                    <div class="image-box">
+                        <img src="Imagenes/proyectosensores.png" alt="Proyecto Arduino">
+                        <div class="caption">Proyecto con sensores</div>
+                    </div>
+                </div>
+                
+                <div class="features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔌</div>
+                        <h3>Hardware Abierto</h3>
+                        <p>Todos los diseños de hardware de Arduino están disponibles bajo licencia Creative Commons, lo que permite a cualquiera fabricar sus propias placas.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💻</div>
+                        <h3>Software Libre</h3>
+                        <p>El entorno de desarrollo de Arduino es de código abierto, facilitando la escritura de código y su carga en la placa.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3>Comunidad Global</h3>
+                        <p>Millones de usuarios en todo el mundo comparten conocimientos, proyectos y experiencias en la comunidad Arduino.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="servicios" class="tab-content">
+            <div class="content-wrapper">
+                <h2>Nuestros Productos</h2>
+                <p>Arduino ofrece una amplia gama de placas, módulos y kits para satisfacer las necesidades de principiantes y expertos en electrónica y programación.</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🟦</div>
+                        <h3>Arduino Uno</h3>
+                        <p>La placa más popular para principiantes, con todo lo necesario para empezar en el mundo de la electrónica.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📏</div>
+                        <h3>Arduino Nano</h3>
+                        <p>Placa compacta ideal para proyectos con espacio limitado, manteniendo toda la funcionalidad.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📶</div>
+                        <h3>Arduino MKR</h3>
+                        <p>Serie de placas diseñadas para proyectos IoT con conectividad WiFi, Bluetooth y LoRa integrada.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🧩</div>
+                        <h3>Kits de Inicio</h3>
+                        <p>Kits completos con todos los componentes necesarios para realizar tus primeros proyectos.</p>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <div class="image-box">
+                        <img src="Imagenes/kitinicio.jpg" alt="Kit Arduino">
+                        <div class="caption">Kit de inicio Arduino</div>
+                    </div>
+                    <div class="image-box">
+                        <img src="Imagenes/roboticaarduino.png" alt="Proyecto robótica">
+                        <div class="caption">Robótica con Arduino</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="nosotros" class="tab-content">
+            <div class="content-wrapper">
+                <h2>Comunidad Arduino</h2>
+                <p>Desde sus inicios en 2005, Arduino ha crecido hasta convertirse en una comunidad global de millones de usuarios que comparten conocimientos, proyectos y experiencias.</p>
+                
+                <div class="stats-container">
+                    <div class="stat">
+                        <div class="stat-number" data-target="30">0</div>
+                        <div class="stat-label">Millones de Usuarios</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">Países</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="18">0</div>
+                        <div class="stat-label">Años de Experiencia</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Proyectos Diarios</div>
+                    </div>
+                </div>
+                
+                <div class="image-container">
+                    <div class="image-box">
+                        <img src="Imagenes/comunidad.png" alt="Comunidad Arduino">
+                        <div class="caption">Comunidad global de makers</div>
+                    </div>
+                    <div class="image-box">
+                        <img src="Imagenes/taller.jpg" alt="Taller Arduino">
+                        <div class="caption">Talleres y eventos</div>
+                    </div>
+                </div>
+                
+                <h3>Nuestra Misión</h3>
+                <p>Hacer la tecnología accesible para todos, permitiendo que cualquier persona pueda crear proyectos interactivos sin necesidad de conocimientos avanzados en electrónica o programación.</p>
+                
+                <h3>Nuestra Filosofía</h3>
+                <p>Creemos en el conocimiento abierto y colaborativo. Todos nuestros diseños y software son de código abierto, fomentando la innovación y el aprendizaje colectivo.</p>
+            </div>
+        </div>
+        
+        <div id="productos" class="tab-content">
+            <div class="content-wrapper">
+                <h2>Proyectos Destacados</h2>
+                <p>Descubre proyectos increíbles creados por la comunidad Arduino. Desde automatización del hogar hasta robótica avanzada, las posibilidades son infinitas.</p>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="Imagenes/invernadero.png" alt="Invernadero automático">
+                        </div>
+                        <div class="product-info">
+                            <h3>Invernadero Automático</h3>
+                            <p>Sistema automatizado para control de temperatura, humedad y riego en invernaderos.</p>
+                            <div class="product-features">
+                                <span>Sensor de humedad</span>
+                                <span>Control de temperatura</span>
+                                <span>Riego automático</span>
+                            </div>
+                            <button class="product-btn">Ver tutorial</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="Imagenes/robotlinea.jpg" alt="Robot seguidor de línea">
+                        </div>
+                        <div class="product-info">
+                            <h3>Robot Seguidor de Línea</h3>
+                            <p>Robot autónomo capaz de seguir una línea marcada en el suelo usando sensores infrarrojos.</p>
+                            <div class="product-features">
+                                <span>Sensores IR</span>
+                                <span>Control PID</span>
+                                <span>Motores DC</span>
+                            </div>
+                            <button class="product-btn">Ver tutorial</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials">
+                    <h3>Lo que dicen nuestros usuarios</h3>
+                    <div class="testimonial-slider">
+                        <div class="testimonial active">
+                            <p>"Arduino me permitió materializar mis ideas sin necesidad de ser un experto en electrónica. Es increíblemente accesible."</p>
+                            <div class="client">- Laura Méndez, Estudiante de Diseño</div>
+                        </div>
+                        <div class="testimonial">
+                            <p>"Como profesor, Arduino ha revolucionado mi manera de enseñar tecnología. Los estudiantes se entusiasman creando proyectos reales."</p>
+                            <div class="client">- Carlos Ruiz, Profesor de Tecnología</div>
+                        </div>
+                        <div class="testimonial">
+                            <p>"He creado un sistema completo de automatización para mi casa usando Arduino. La documentación y comunidad son excelentes."</p>
+                            <div class="client">- Ana Torres, Ingeniera</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-controls">
+                        <button class="testimonial-prev">‹</button>
+                        <button class="testimonial-next">›</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="contacto" class="tab-content">
+            <div class="content-wrapper">
+                <h2>Contáctanos</h2>
+                <p>¿Tienes preguntas sobre Arduino? ¿Necesitas ayuda con tu proyecto? Estamos aquí para ayudarte.</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Información de Contacto</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Via Andrea Appiani, 25, 20900 Monza MB, Italia</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>+39 039 596 2811</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@arduino.cc</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕒</div>
+                            <div>
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9:00 - 18:00 CET</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+                
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <h3>Nuestra Ubicación</h3>
+                        <p>Visita nuestra sede en Monza, Italia</p>
+                        <a href="https://www.google.com/maps/place/Arduino/@45.5833721,9.2648713,17z/data=!3m1!4b1!4m6!3m5!1s0x4786bbef3b6d5c07:0x3e9b3b3b3b3b3b3b!8m2!3d45.5833721!4d9.2674462!16s%2Fg%2F11b8z5z5z5?entry=ttu" target="_blank" class="map-link">Ver en Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
